@@ -1,0 +1,8 @@
+
+🔗 LINKS DO PROJETO “Mistérios & Lendas”
+
+📘 Ebook: ./Misterios_e_Lendas_Ebook.pdf
+🧩 Prompts: ./prompts.txt
+📝 Artigo na DIO: [adicione o link após publicação]
+🌐 Template base: https://github.com/felipeAguiarCode/prompts-recipe-to-create-a-ebook
+🎨 Figma (opcional): https://www.figma.com/

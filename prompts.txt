@@ -1,0 +1,31 @@
+
+🎧 PROJETO: Podcast “Mistérios & Lendas”
+
+🔹 Objetivo:
+Criar um podcast fictício com roteiro, introdução, entrevistas e narração inspiradas em casos misteriosos e lendas urbanas brasileiras.
+
+---
+
+🪄 Prompt 1: Criação do Conceito
+"Crie um conceito para um podcast chamado 'Mistérios & Lendas', que mistura suspense, curiosidades históricas e relatos sobrenaturais, com estilo narrativo envolvente."
+
+---
+
+🎙️ Prompt 2: Estrutura do Episódio
+"Monte a estrutura completa de um episódio de podcast de 10 minutos sobre uma lenda brasileira famosa (ex: Cuca, Loira do Banheiro, Corpo Seco).
+Inclua: introdução, contexto histórico, entrevista fictícia e encerramento reflexivo."
+
+---
+
+🧛 Prompt 3: Tom Narrativo e Estilo
+"Reescreva o roteiro com tom misterioso e cinematográfico, como se fosse narrado por uma voz calma e profunda, típica de podcasts de suspense."
+
+---
+
+📖 Prompt 4: Ebook Temático
+"Transforme o roteiro do podcast em um ebook curto (5 páginas), com introdução sobre a origem da lenda, curiosidades, e reflexões finais sobre o impacto cultural dessas histórias."
+
+---
+
+🧠 Prompt 5: Design e Organização
+"Monte o sumário e a divisão de capítulos do ebook, com títulos atrativos e subtítulos que despertem curiosidade, como 'O Enigma da Noite', 'Vozes do Passado' e 'Entre o Real e o Sobrenatural'."
